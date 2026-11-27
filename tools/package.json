@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "description": "Browser smoke tests for the Flutter web preview",
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "scripts": {
+    "capture": "node capture_web.cjs",
+    "verify": "node verify_web.cjs"
+  }
+}

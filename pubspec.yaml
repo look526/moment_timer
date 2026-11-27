@@ -1,0 +1,39 @@
+name: moment_timer
+description: "一刻：支持单次计时与多阶段分组训练的自适应定时器。"
+publish_to: 'none'
+version: 1.2.2+5
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+  lucide_icons_flutter: ^4.0.3
+  flutter_local_notifications: ^22.0.0
+  timezone: ^0.11.2
+  wakelock_plus: ^1.8.2
+  audioplayers: ^6.8.1
+  cupertino_icons: ^1.0.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/fonts/Inter-LICENSE.txt
+    - assets/fonts/NotoSansSC-LICENSE.txt
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+    - family: Noto Sans SC
+      fonts:
+        - asset: assets/fonts/NotoSansSC.ttf
